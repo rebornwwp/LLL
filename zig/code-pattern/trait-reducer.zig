@@ -2,6 +2,7 @@ const std = @import("std");
 
 /// Trait 示例：用“编译期 struct 装一组函数/值”来表达类型契约。
 /// 这不是语言特性，只是一种 Zig 约定（受 OCaml module / Rust trait 启发）。
+/// 参考: https://www.axelmagn.com/blog/202610-zig-traits/ (We Have Traits at Home)
 
 /// 辅助函数：把 Impl 里的字段/声明组装成一个 Trait 实例，减少样板代码。
 /// 兼容 Zig 0.17.x（Type.Struct 使用 field_names，而非新版本的 fields）。
